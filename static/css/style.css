@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Nunito', sans-serif; /* Uma fonte moderna e elegante */
+    background-color: #f3f6fd; /* Um tom de azul bem claro e suave */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px; /* Adiciona um pouco de padding ao redor em telas menores */
+    box-sizing: border-box; /* Garante que o padding não afete a largura total */
+}
+
+main {
+    width: 100%;
+    max-width: 500px; /* Largura máxima para telas maiores */
+}
+
+.card {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 15px; /* Bordas mais suaves */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1); /* Sombra mais pronunciada e suave */
+}
+
+h1 {
+    color: #2c3e50; /* Um tom de azul escuro */
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 2.5rem; /* Tamanho da fonte maior */
+    font-weight: 700; /* Mais negrito */
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600; /* Um pouco mais de peso */
+    color: #34495e; /* Outro tom de azul escuro */
+    font-size: 1rem;
+}
+
+.form-control {
+    width: calc(100% - 20px);
+    padding: 15px;
+    border: 1px solid #d1d8e2; /* Borda mais clara */
+    border-radius: 8px; /* Bordas mais arredondadas */
+    box-sizing: border-box;
+    font-size: 1.1rem;
+    transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.form-control:focus {
+    border-color: #007bff; /* Azul primário ao receber foco */
+    outline: none;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25); /* Sombra de foco padrão do Bootstrap */
+}
+
+select.form-control {
+    appearance: none;
+    background-image: url('data:image/svg+xml;utf8,<svg fill="#2c3e50" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>'); /* Ícone de seta SVG */
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 1em;
+    padding-right: 35px;
+}
+
+select.form-control::-ms-expand { /* Remove a seta padrão no IE */
+    display: none;
+}
+
+.btn {
+    display: inline-block;
+    font-weight: 500;
+    color: #fff;
+    text-align: center;
+    vertical-align: middle;
+    user-select: none;
+    background-color: #007bff;
+    border: 1px solid #007bff;
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 123, 255, 0.2);
+    width: 100%; /* Botão ocupa a largura total */
+}
+
+.btn:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+    box-shadow: 0 4px 8px rgba(0, 86, 179, 0.2);
+}
+
+.btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.5);
+}
